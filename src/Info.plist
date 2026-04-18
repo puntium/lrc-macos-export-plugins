@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.example.ImportToPhotos</string>
+    <key>CFBundleExecutable</key>
+    <string>import_to_photos</string>
+    <key>CFBundleName</key>
+    <string>Lightroom Export To Photos.app Helper</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>LSBackgroundOnly</key>
+    <true/>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>This tool imports photos from Lightroom into your Photos library.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>This tool imports photos from Lightroom into your Photos library.</string>
+</dict>
+</plist>
